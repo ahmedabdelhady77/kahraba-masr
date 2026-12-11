@@ -1,0 +1,13 @@
+{
+  "name": "kahraba-masr-v24",
+  "version": "24.0.0",
+  "description": "Kahraba Masr v24.0 reconciliation and deployment server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
